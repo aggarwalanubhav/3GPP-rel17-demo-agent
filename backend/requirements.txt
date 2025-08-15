@@ -1,0 +1,57 @@
+# Core FastAPI dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Authentication and validation
+python-jose[cryptography]
+pydantic
+pydantic-settings
+
+# Environment and configuration
+python-dotenv
+loguru
+
+# AI/LLM dependencies
+openai
+openai-agents
+
+# Web scraping and search
+google-api-python-client
+requests
+beautifulsoup4
+aiohttp
+
+# Text processing and NLP
+tiktoken
+sentence-transformers
+
+# Vector database and embeddings
+chromadb
+langchain
+langchain-community
+langchain-core
+langchain-openai
+
+# Document processing
+PyPDF2
+PyMuPDF
+pypdf
+
+# Data processing
+numpy
+pandas
+scipy
+
+# Visualization (optional)
+matplotlib
+plotly
+
+# Development and testing
+pytest
+pytest-asyncio
+
+# Additional utilities
+python-magic
+pathlib
+typing-extensions
